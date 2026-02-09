@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="priyans5-EmotiLog"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:padding="16dp"
+            android:gravity="center" />
+
+        <!-- Emotion Buttons Row 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/btnHappy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="😊 Happy" />
+
+            <Button
+                android:id="@+id/btnSad"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="😢 Sad"
+                android:layout_marginStart="12dp" />
+        </LinearLayout>
+
+        <!-- Emotion Buttons Row 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="12dp">
+
+            <Button
+                android:id="@+id/btnAngry"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="😡 Angry" />
+
+            <Button
+                android:id="@+id/btnExcited"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🤩 Excited"
+                android:layout_marginStart="12dp" />
+        </LinearLayout>
+
+        <!-- Emotion Buttons Row 3 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="12dp">
+
+            <Button
+                android:id="@+id/btnGrateful"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🙏 Grateful" />
+
+            <Button
+                android:id="@+id/btnScared"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="😨 Scared"
+                android:layout_marginStart="12dp" />
+        </LinearLayout>
+
+        <!-- Navigation Buttons -->
+        <Button
+            android:id="@+id/btnViewLogs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View Logs"
+            android:layout_marginTop="24dp" />
+
+        <Button
+            android:id="@+id/btnViewSummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View Summary"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+
+</ScrollView>
